@@ -4,7 +4,7 @@
   "name": "backpack-body",
   "title": "Backpack body",
   "description": "The body, front pocket and zips of an adjustable school backpack for Blender.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/backpack-body",
@@ -32,7 +32,7 @@
       "settings": {"Part": "Pocket zip"}
     }
   ],
-  "dependencies": {"open": {"StoryUniverseStudio/zipper": "1.0.0"}},
+  "dependencies": {"open": {"StoryUniverseStudio/zipper": "1.1.0"}},
   "interface": {
     "offers": [
       {
@@ -111,12 +111,48 @@
           {"name": "Wrinkles", "type": "number", "unit": "factor", "default": 0.55, "min": 0.0, "max": 1.0},
           {"name": "Zip width", "type": "number", "unit": "m", "default": 0.021, "min": 0.015, "max": 0.06},
           {"name": "Slider 1", "type": "number", "unit": "factor", "default": 0.1, "min": 0.0, "max": 1.0},
-          {"name": "Slider 2", "type": "number", "unit": "factor", "default": 0.17, "min": 0.0, "max": 1.0}
+          {"name": "Slider 2", "type": "number", "unit": "factor", "default": 0.17, "min": 0.0, "max": 1.0},
+          {
+            "name": "Main open",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "How far the front folds down. It opens between the two sliders, so move those apart too"
+          },
+          {
+            "name": "Pocket open",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "The same for the pocket, from its slider to the end"
+          },
+          {"name": "Pocket slider", "type": "number", "unit": "factor", "default": 0.9, "min": 0.0, "max": 1.0},
+          {"name": "Sleeve", "type": "boolean", "default": true, "description": "A flat pocket inside, against the back"},
+          {
+            "name": "Position",
+            "type": "choice",
+            "default": "Standing",
+            "choices": ["Standing", "On its back", "On its front", "Hanging"],
+            "description": "How the weight pulls the cloth. This doesn't turn the bag, so turn the object to match"
+          }
         ],
-        "slots": ["Fabric", "Base", "Piping", "Thread", "Zip tape", "Zip coil", "Zip metal"],
+        "slots": ["Fabric", "Lining", "Base", "Piping", "Thread", "Zip tape", "Zip coil", "Zip metal"],
         "attributes": ["UVMap", "cavity", "wear"]
       },
       {"name": "Backpack body", "kind": "object", "file": "Backpack body.blend"}
     ]
-  }
+  },
+  "movement": [
+    {"offer": {"kind": "node_group", "name": "Backpack body"}, "setting": "Main open", "kind": "shape", "about": "The front folds down"},
+    {
+      "offer": {"kind": "node_group", "name": "Backpack body"},
+      "setting": "Pocket open",
+      "kind": "shape",
+      "about": "The front of the pocket folds down"
+    }
+  ]
 }
