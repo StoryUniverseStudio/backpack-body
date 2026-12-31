@@ -91,5 +91,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.1:** uses the newest parts, whose flat faces now look flat at Background. Hero and Standard are the same as before
 - **1.1.0:** the bag and pocket open, with a lining and a sleeve inside. **Position** makes the cloth sag for lying down or hanging. The pocket zip goes further down the sides, and small creases at the bottom corners are gone. New settings start off, and there is one new material, **Lining**
 - **1.0.0:** first version

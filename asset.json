@@ -4,7 +4,7 @@
   "name": "backpack-body",
   "title": "Backpack body",
   "description": "The body, front pocket and zips of an adjustable school backpack for Blender.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/backpack-body",
@@ -32,7 +32,7 @@
       "settings": {"Part": "Pocket zip"}
     }
   ],
-  "dependencies": {"open": {"StoryUniverseStudio/zipper": "1.1.0"}},
+  "dependencies": {"open": {"StoryUniverseStudio/zipper": "1.1.1"}},
   "interface": {
     "offers": [
       {
